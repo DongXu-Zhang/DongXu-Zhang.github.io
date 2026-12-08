@@ -1,42 +1,60 @@
-- date: Oct. 2026
-  text: "I will join Tsinghua University in September 2027 to pursue a Ph.D. under the supervision of Prof. Chang Qiao."
-  url: https://faculty.dpi.tsinghua.edu.cn/qiaochang/zh_CN/index.htm
-- date: "2026"
-  paper: intern-atlas
-  url: "#paper-intern-atlas"
-- date: "2026"
-  paper: vict
-  url: "#paper-vict"
+# Acceptance announcements only, in reverse chronological order.
+# Conference months follow official author-notification dates unless the author
+# has supplied the actual month. Journal months were confirmed by the author.
+- date: Nov. 2026
+  month: "2026-11"
+  papers: [spikingmot, residue-credit-alignment]
+  date_basis: author_confirmed
+  date_source: https://aaai.org/conference/aaai/aaai-27/submission-instructions/
+- date: Sep. 2026
+  month: "2026-09"
+  papers: [intern-atlas]
+  date_basis: official_notification
+  date_source: https://neurips.cc/Conferences/2026/Dates
+- date: Aug. 2026
+  month: "2026-08"
+  papers: [vict]
+  date_basis: official_notification
+  date_source: https://2026.emnlp.org/calls/main_conference_papers/
 - date: Jun. 2026
-  paper: coficot
-  url: "#paper-coficot"
+  month: "2026-06"
+  papers: [coficot]
+  date_basis: official_notification
+  date_source: https://www.auai.org/uai2026/important_dates
 - date: Jun. 2026
-  paper: pointrie
-  url: "#paper-pointrie"
+  month: "2026-06"
+  papers: [pointrie]
+  date_basis: official_notification
+  date_source: https://eccv.ecva.net/Conferences/2026/Dates
 - date: May 2026
-  paper: regularized-policy
-  url: "#paper-regularized-policy"
-- date: May 2026
-  text: "Our paper “Intern-Atlas: A Methodological Evolution Graph as Research Infrastructure for AI Scientists” was featured on Hugging Face Daily Papers on May 1."
-  url: https://huggingface.co/papers/date/2026-05-01
+  month: "2026-05"
+  papers: [regularized-policy]
+  date_basis: official_notification
+  date_source: https://e-nns.org/icann2026/important-dates/
 - date: Apr. 2026
-  paper: v-skip
-  url: "#paper-v-skip"
+  month: "2026-04"
+  papers: [v-skip]
+  date_basis: official_notification
+  date_source: https://2026.aclweb.org/
 - date: Mar. 2026
-  paper: pointrft
-  url: "#paper-pointrft"
-- date: Mar. 2026
-  paper: personalq
-  url: "#paper-personalq"
-- date: Mar. 2026
-  text: "Our paper “PointCoT: A Multi-modal Benchmark for Explicit 3D Geometric Reasoning” is available on arXiv."
-  url: "#paper-pointcot"
+  month: "2026-03"
+  papers: [pointrft, personalq]
+  date_basis: official_notification
+  date_source: https://ieee-cas.org/files/ieeecass/2025-12/icme-2026-cfp.pdf
 - date: Jan. 2026
-  paper: igasa
-  url: "#paper-igasa"
+  month: "2026-01"
+  papers: [igasa]
+  venue_type: journal
+  date_basis: author_confirmed
+  source_notes: "January 2026 acceptance confirmed by Dongxu Zhang on 2026-12-08."
 - date: Jan. 2026
-  paper: cmhanet
-  url: "#paper-cmhanet"
+  month: "2026-01"
+  papers: [cmhanet]
+  venue_type: journal
+  date_basis: author_confirmed
+  source_notes: "January 2026 acceptance confirmed by Dongxu Zhang on 2026-12-08."
 - date: Jan. 2026
-  paper: local-field
-  url: "#paper-local-field"
+  month: "2026-01"
+  papers: [local-field]
+  date_basis: official_notification
+  date_source: https://2026.ieeeicassp.org/call-for-papers/

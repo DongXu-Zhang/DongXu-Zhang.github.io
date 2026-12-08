@@ -52,8 +52,9 @@ resource links. The files and their sources remain available for maintenance.
   and stored resource links are not rendered. `publication_name` records the formal
   venue when the display label is abbreviated.
 - `_data/news.yml`: updates in display order; the first seven are visible by default.
-  Acceptance entries reference a paper ID so titles, venues, and sentence structure
-  remain consistent with the publication data.
+  Each entry lists paper IDs grouped by month and venue. Only the paper count and
+  acceptance venue are displayed; paper titles stay in Publications. The `month`
+  field uses YYYY-MM, with `date_basis` and `date_source` recording provenance.
 - `_data/projects.yml`: project dates, roles, repository links, and descriptions.
 - `_data/background.yml`: education, research experience, awards, and talks.
 - `_data/institutions.yml`: shared institution logos, referenced by the education

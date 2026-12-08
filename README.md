@@ -10,24 +10,25 @@ My research interests include efficient and reliable reasoning in large language
 
 ## News
 
-- [Oct. 2026] I will join Tsinghua University in September 2027 to pursue a Ph.D. under the supervision of Prof. Chang Qiao.
-- [2026] Our paper "Intern-Atlas: A Methodological Evolution Graph as Research Infrastructure for AI Scientists" has been accepted to NeurIPS 2026.
-- [2026] Our paper "VICT: Verifier-Instrumented Credit Tracing for Long-Horizon LLM Agent Reinforcement Learning" has been accepted to EMNLP 2026.
-- [Jun. 2026] Our paper "Not All Queries Need Deep Thought: CoFiCot for Adaptive Coarse-to-fine Stateful Refinement" has been accepted to UAI 2026.
-- [Jun. 2026] Our paper "Tri-Efficient Transfer Learning for Point Cloud Videos" has been accepted to ECCV 2026.
-- [May 2026] Our paper "Robust Regularized Policy Iteration under Transition Uncertainty" has been accepted to ICANN 2026.
-- [May 2026] Our paper “Intern-Atlas: A Methodological Evolution Graph as Research Infrastructure for AI Scientists” was featured on Hugging Face Daily Papers on May 1.
-- [Apr. 2026] Our paper "Chain-of-Thought Compression Should Not Be Blind: V-Skip for Efficient Multimodal Reasoning via Dual-Path Anchoring" has been accepted to ACL 2026 (main conference, oral presentation).
-- [Mar. 2026] Our paper "PointRFT: Explicit Reinforcement Fine-tuning for Point Cloud Few-shot Learning" has been accepted to ICME 2026.
-- [Mar. 2026] Our paper "PersonalQ: Select, Quantize, and Serve Personalized Diffusion Models for Efficient Inference" has been accepted to ICME 2026.
-- [Mar. 2026] Our paper “PointCoT: A Multi-modal Benchmark for Explicit 3D Geometric Reasoning” is available on arXiv.
-- [Jan. 2026] Our paper "IGASA: Integrated Geometry-Aware and Skip-Attention Modules for Enhanced Point Cloud Registration" has been accepted by IEEE TCSVT.
-- [Jan. 2026] Our paper "CMHANet: A Cross-Modal Hybrid Attention Network for Point Cloud Registration" has been accepted by Neurocomputing.
-- [Jan. 2026] Our paper "Deep Local Field Consistency for Non-Rigid Point Cloud Registration" has been accepted to ICASSP 2026.
+- [Nov. 2026] Two papers have been accepted to AAAI 2027.
+- [Sep. 2026] One paper has been accepted to NeurIPS 2026.
+- [Aug. 2026] One paper has been accepted to EMNLP 2026.
+- [Jun. 2026] One paper has been accepted to UAI 2026.
+- [Jun. 2026] One paper has been accepted to ECCV 2026.
+- [May 2026] One paper has been accepted to ICANN 2026.
+- [Apr. 2026] One paper has been accepted to ACL 2026.
+- [Mar. 2026] Two papers have been accepted to ICME 2026.
+- [Jan. 2026] One paper has been accepted by IEEE TCSVT.
+- [Jan. 2026] One paper has been accepted by Neurocomputing.
+- [Jan. 2026] One paper has been accepted to ICASSP 2026.
 
 ## Publications
 
 Equal contribution: * · Corresponding author: †
+
+- [AAAI 2027] SpikingMOT: A Spike-Driven Multi-Object Tracker. Yiding Sun\*, Xiangyang Yang\*, **Dongxu Zhang**\*, Qirui Wang, Zijie Xu, Wenxuan Liu, Shuiwang Li, Jihua Zhu, Zhaofei Yu, Tiejun Huang.
+
+- [AAAI 2027] Steering Inverse Folding toward Functional Consistency via Residue-Credit Preference Alignment. Pengcheng Li\*, **Dongxu Zhang**\*, Yujun Wu, Zhengyang Zhang, Qirui Wang, Mingxi Fu, Shaohua Ma.
 
 - [NeurIPS 2026] Intern-Atlas: A Methodological Evolution Graph as Research Infrastructure for AI Scientists. Yujun Wu\*, **Dongxu Zhang**\*, Xinchen Li, et al.
 
