@@ -2,4 +2,4 @@
 {% assign paper_count = update.papers | size %}
 {% assign first_paper_id = update.papers | first %}
 {% assign news_paper = site.data.publications | where: 'id', first_paper_id | first %}
-<li><time class="news-date" datetime="{{ update.month }}">{{ update.date }}</time><span>{% if paper_count == 1 %}One paper has{% elsif paper_count == 2 %}Two papers have{% else %}{{ paper_count }} papers have{% endif %} been accepted {% if update.venue_type == 'journal' %}by {{ news_paper.venue }}{% else %}to {{ news_paper.venue }} {{ news_paper.year }}{% endif %}.</span></li>
+<li><time class="news-date" datetime="{{ update.month }}">{{ update.date }}</time><span class="news-message"><span class="news-emoji"{% if include.latest %} data-celebrate{% endif %} aria-hidden="true">🎉</span><span class="news-text">{% if paper_count == 1 %}One paper has{% elsif paper_count == 2 %}Two papers have{% else %}{{ paper_count }} papers have{% endif %} been accepted {% if update.venue_type == 'journal' %}by {{ news_paper.venue }}{% else %}to {{ news_paper.venue }} {{ news_paper.year }}{% endif %}.</span></span></li>

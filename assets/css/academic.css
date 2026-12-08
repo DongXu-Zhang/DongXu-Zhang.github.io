@@ -7,6 +7,7 @@
   --accent: #285278;
   --accent-hover: #173956;
   --thu: #68348a;
+  --emoji: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
   --serif: Georgia, "Times New Roman", serif;
   --sans: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
 }
@@ -59,7 +60,7 @@ h3 { font-size: 15px; line-height: 1.5; font-weight: 600; }
 .incoming-note > div { min-width: 0; }
 .incoming-note p { font-size: 12px; line-height: 1.65; color: var(--muted); }
 .incoming-note .incoming-title { color: var(--ink); font-size: 14px; font-weight: 600; margin-bottom: 2px; }
-.incoming-note .incoming-title span { font-weight: 400; }
+.incoming-note .incoming-title > span { font-weight: 400; }
 .incoming-note a { color: var(--thu); }
 .intro-copy p + p { margin-top: 13px; }
 .intro-copy { font-size: 15px; line-height: 1.8; }
@@ -177,7 +178,7 @@ h3 { font-size: 15px; line-height: 1.5; font-weight: 600; }
   .incoming-note { gap: 12px; padding: 14px; margin-bottom: 21px; }
   .incoming-note img { width: 36px; height: 36px; flex-basis: 36px; }
   .incoming-note .incoming-title { font-size: 12px; }
-  .incoming-note .incoming-title span { display: block; }
+  .incoming-note .incoming-title > span { display: block; }
   .incoming-note p { font-size: 10px; }
   .intro-copy { font-size: 14px; line-height: 1.85; }
   .intro-copy p + p { margin-top: 14px; }
@@ -228,3 +229,23 @@ h3 { font-size: 15px; line-height: 1.5; font-weight: 600; }
   details > :not(summary) { display: block !important; }
   a { color: inherit; }
 }
+
+.personal-emoji { display: inline-block; font-family: var(--emoji); font-style: normal; font-weight: 400; line-height: 1; }
+.intro-wave { margin-right: 3px; font-size: 15px; vertical-align: -.04em; }
+.incoming-note .milestone-sparkle { margin-left: 3px; font-size: 12px; vertical-align: .02em; }
+.contact-emoji { margin-right: 3px; font-size: .72em; vertical-align: .06em; }
+.news-message { display: flex; align-items: flex-start; gap: 5px; min-width: 0; }
+.news-text { flex: 1; min-width: 0; }
+.news-emoji { display: inline-block; flex: 0 0 24px; width: 24px; font: 14px/24px var(--emoji); text-align: center; }
+.celebrate-button { display: inline-flex; align-items: center; justify-content: center; flex: 0 0 24px; width: 24px; height: 24px; margin: 0; padding: 0; border: 0; border-radius: 4px; background: transparent; cursor: pointer; }
+.celebrate-button:hover, .celebrate-button.is-celebrating { background: #f4edf8; }
+.celebrate-button .news-emoji { flex: none; }
+.celebration-overlay { position: fixed; inset: 0; z-index: 60; overflow: hidden; pointer-events: none; }
+.celebration-particle { position: absolute; left: var(--origin-x); top: var(--origin-y); width: 4px; height: 5px; border-radius: 1px; background: var(--spark-color); animation: celebrate-spark .6s ease-out both; }
+@keyframes celebrate-spark {
+  0% { opacity: 1; transform: translate(-50%, -50%) scale(.45); }
+  70% { opacity: .8; }
+  100% { opacity: 0; transform: translate(calc(-50% + var(--spark-x)), calc(-50% + var(--spark-y))) rotate(var(--spark-turn)) scale(.3); }
+}
+@media (prefers-reduced-motion: reduce) { .celebration-overlay { display: none; } }
+@media print { .celebration-overlay { display: none; } }

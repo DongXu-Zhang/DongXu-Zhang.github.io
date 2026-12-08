@@ -12,12 +12,12 @@ redirect_from:
   <div class="incoming-note">
     <img src="{{ '/images/thu-emblem.svg' | relative_url }}" width="46" height="46" alt="Tsinghua University emblem">
     <div>
-      <p class="incoming-title">{{ site.data.profile.incoming.label }} <span>· {{ site.data.profile.incoming.university }}</span></p>
+      <p class="incoming-title">{{ site.data.profile.incoming.label }} <span>· {{ site.data.profile.incoming.university }} <span class="personal-emoji milestone-sparkle" aria-hidden="true">✨</span></span></p>
       <p>Starting {{ site.data.profile.incoming.date }} · Advisor: <a href="{{ site.data.profile.incoming.advisor_url }}" target="_blank" rel="noopener noreferrer">Prof. {{ site.data.profile.incoming.advisor }}</a></p>
     </div>
   </div>
   <div class="intro-copy">
-    <p>I am a master's student in Software Engineering at Xi'an Jiaotong University, advised by <a href="https://gr.xjtu.edu.cn/web/zhujh" target="_blank" rel="noopener noreferrer">Prof. Jihua Zhu</a>. I will join {{ site.data.profile.incoming.university }} in {{ site.data.profile.incoming.date }} to pursue a Ph.D. under the supervision of <a href="{{ site.data.profile.incoming.advisor_url }}" target="_blank" rel="noopener noreferrer">Prof. {{ site.data.profile.incoming.advisor }}</a>.</p>
+    <p><span class="personal-emoji intro-wave" aria-hidden="true">👋</span> I am a master's student in Software Engineering at Xi'an Jiaotong University, advised by <a href="https://gr.xjtu.edu.cn/web/zhujh" target="_blank" rel="noopener noreferrer">Prof. Jihua Zhu</a>. I will join {{ site.data.profile.incoming.university }} in {{ site.data.profile.incoming.date }} to pursue a Ph.D. under the supervision of <a href="{{ site.data.profile.incoming.advisor_url }}" target="_blank" rel="noopener noreferrer">Prof. {{ site.data.profile.incoming.advisor }}</a>.</p>
     <p>I received my B.Eng. in Computer Science and Technology from Taiyuan University of Technology, where I was advised by <a href="https://rjxy.tyut.edu.cn/info/1191/3989.htm" target="_blank" rel="noopener noreferrer">Prof. Juanjuan Zhao</a>. I previously visited <a href="https://www.shlab.org.cn/" target="_blank" rel="noopener noreferrer">Shanghai AI Laboratory</a>, working with <a href="https://chengtan9907.github.io/" target="_blank" rel="noopener noreferrer">Cheng Tan</a>, and was a research intern with <a href="https://scholar.google.com/citations?hl=zh-CN&amp;user=b4cE0J4AAAAJ" target="_blank" rel="noopener noreferrer">Ning Yang</a> at the Institute of Automation, Chinese Academy of Sciences.</p>
     <p>My research interests include efficient and reliable reasoning in large language models, multimodal learning, and AI for scientific discovery. My earlier work focused on 3D vision and point cloud registration.</p>
   </div>
@@ -27,7 +27,7 @@ redirect_from:
   <span id="-news" class="legacy-anchor" aria-hidden="true"></span>
   <h2 id="news-title">News</h2>
   <ul class="news-list">
-    {% for update in site.data.news limit:7 %}{% include news-item.html update=update %}{% endfor %}
+    {% for update in site.data.news limit:7 %}{% include news-item.html update=update latest=forloop.first %}{% endfor %}
   </ul>
   <details class="news-archive disclosure">
     <summary>Earlier updates <span aria-hidden="true">+</span></summary>
@@ -92,7 +92,7 @@ redirect_from:
 </div>
 
 <section class="section contact-section" id="contact" aria-labelledby="contact-title">
-  <h2 id="contact-title">Get in touch</h2>
+  <h2 id="contact-title"><span class="personal-emoji contact-emoji" aria-hidden="true">☕</span> Get in touch</h2>
   <p>I welcome conversations about reasoning, multimodal learning, and AI for science.</p>
   <a class="contact-link" href="mailto:{{ site.author.email }}">{{ site.author.email }} <span aria-hidden="true">↗</span></a>
 </section>
